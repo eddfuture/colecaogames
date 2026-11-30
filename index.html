@@ -1542,7 +1542,13 @@ async function loadFromGitHub() {
     if (content.covers) { Object.assign(covers, content.covers); saveCovers(); }
     if (content.rankings_jogados) rankingsJogados = content.rankings_jogados;
     if (content.rankings_lancados) rankingsLancados = content.rankings_lancados;
-    if (content.awards_links) localStorage.setItem('awards_links_v1', JSON.stringify(content.awards_links));
+    // Mescla vínculos da nuvem com os locais (local não se perde; nuvem completa o que falta)
+    try {
+      const locA = JSON.parse(localStorage.getItem('awards_links_v1') || '{}');
+      localStorage.setItem('awards_links_v1', JSON.stringify({ ...(content.awards_links || {}), ...locA }));
+      const locR = JSON.parse(localStorage.getItem('ranking_links_v1') || '{}');
+      localStorage.setItem('ranking_links_v1', JSON.stringify({ ...(content.ranking_links || {}), ...locR }));
+    } catch(e2) {}
     showSyncStatus('✅ Sincronizado', 'var(--green)');
     setTimeout(() => showSyncStatus(''), 3000);
   } catch(e) {
@@ -1559,9 +1565,10 @@ async function saveToGitHub() {
   showSyncStatus('💾 Salvando...', 'var(--accent)');
   try {
     const awardsLinks = JSON.parse(localStorage.getItem('awards_links_v1') || '{}');
+    const rankingLinks = JSON.parse(localStorage.getItem('ranking_links_v1') || '{}');
     const smallCovers = {};
     Object.entries(covers).forEach(([k, v]) => { if (v && v !== 'none' && !v.startsWith('data:')) smallCovers[k] = v; });
-    const data = { games, covers: smallCovers, rankings_jogados: rankingsJogados || {}, rankings_lancados: rankingsLancados || {}, awards_links: awardsLinks, last_updated: new Date().toISOString() };
+    const data = { games, covers: smallCovers, rankings_jogados: rankingsJogados || {}, rankings_lancados: rankingsLancados || {}, awards_links: awardsLinks, ranking_links: rankingLinks, last_updated: new Date().toISOString() };
     const content = btoa(unescape(encodeURIComponent(JSON.stringify(data, null, 2))));
     const res = await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/contents/' + GITHUB_FILE, {
       method: 'PUT',
@@ -2736,7 +2743,7 @@ function renderRankingTable(id, list, type, year) {
 
     // Tenta vínculo manual primeiro, depois nome exato
     let found = rankLinks[linkKey] ? games.find(g => g.id === rankLinks[linkKey]) : null;
-    if (!found) found = games.find(g => g.nome.toLowerCase().trim() === row.jogo.toLowerCase().trim());
+    if (!found) { const nk = normRankName(row.jogo); found = games.find(g => normRankName(g.nome) === nk); }
 
     const coverUrl = found ? covers[String(found.id)] : null;
     const hasCover = coverUrl && coverUrl !== 'none';
@@ -2806,12 +2813,17 @@ function linkRankingGame(linkKey, type, year) {
   modal.addEventListener('click', e => { if (e.target === modal) modal.remove(); });
 }
 
+function normRankName(n) {
+  return String(n || '').replace(/[\u2018\u2019\u02BC`´]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/[\u2013\u2014]/g, '-').replace(/\s+/g, ' ').toLowerCase().trim();
+}
+
 function confirmLinkRanking(linkKey, type, year, gameId) {
   if (!isEditMode) { alert("⚠️ Entre com a senha de edição para fazer alterações."); return; }
   let rankLinks = {};
   try { rankLinks = JSON.parse(localStorage.getItem('ranking_links_v1') || '{}'); } catch(e) {}
   rankLinks[linkKey] = gameId;
   localStorage.setItem('ranking_links_v1', JSON.stringify(rankLinks));
+  save();
   document.getElementById('link-ranking-modal')?.remove();
   renderRankingTable(type === 'jogados' ? 'table-jogados' : 'table-lancados', getRankingList(type, year), type, year);
 }
@@ -2822,6 +2834,7 @@ function unlinkRankingGame(linkKey, type, year) {
   try { rankLinks = JSON.parse(localStorage.getItem('ranking_links_v1') || '{}'); } catch(e) {}
   delete rankLinks[linkKey];
   localStorage.setItem('ranking_links_v1', JSON.stringify(rankLinks));
+  save();
   renderRankingTable(type === 'jogados' ? 'table-jogados' : 'table-lancados', getRankingList(type, year), type, year);
 }
 
@@ -2862,6 +2875,7 @@ function confirmLinkAward(nomeAward, gameId) {
   try { Object.assign(data, JSON.parse(localStorage.getItem('awards_links_v1') || '{}')); } catch(e) {}
   data[nomeAward] = gameId;
   localStorage.setItem('awards_links_v1', JSON.stringify(data));
+  save();
   document.getElementById('link-award-modal')?.remove();
   buildGameAwards();
 }
@@ -2872,6 +2886,7 @@ function unlinkAwardGame(nomeAward) {
   try { Object.assign(data, JSON.parse(localStorage.getItem('awards_links_v1') || '{}')); } catch(e) {}
   delete data[nomeAward];
   localStorage.setItem('awards_links_v1', JSON.stringify(data));
+  save();
   buildGameAwards();
 }
 
