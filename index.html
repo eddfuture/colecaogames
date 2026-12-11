@@ -1546,6 +1546,7 @@ async function loadFromGitHub() {
     try {
       const locA = JSON.parse(localStorage.getItem('awards_links_v1') || '{}');
       localStorage.setItem('awards_links_v1', JSON.stringify({ ...(content.awards_links || {}), ...locA }));
+      if (content.awards_extra) localStorage.setItem('awards_extra_v1', JSON.stringify(content.awards_extra));
       const locR = JSON.parse(localStorage.getItem('ranking_links_v1') || '{}');
       localStorage.setItem('ranking_links_v1', JSON.stringify({ ...(content.ranking_links || {}), ...locR }));
     } catch(e2) {}
@@ -1566,9 +1567,10 @@ async function saveToGitHub() {
   try {
     const awardsLinks = JSON.parse(localStorage.getItem('awards_links_v1') || '{}');
     const rankingLinks = JSON.parse(localStorage.getItem('ranking_links_v1') || '{}');
+    const awardsExtra = JSON.parse(localStorage.getItem('awards_extra_v1') || '{}');
     const smallCovers = {};
     Object.entries(covers).forEach(([k, v]) => { if (v && v !== 'none' && !v.startsWith('data:')) smallCovers[k] = v; });
-    const data = { games, covers: smallCovers, rankings_jogados: rankingsJogados || {}, rankings_lancados: rankingsLancados || {}, awards_links: awardsLinks, ranking_links: rankingLinks, last_updated: new Date().toISOString() };
+    const data = { games, covers: smallCovers, rankings_jogados: rankingsJogados || {}, rankings_lancados: rankingsLancados || {}, awards_links: awardsLinks, ranking_links: rankingLinks, awards_extra: awardsExtra, last_updated: new Date().toISOString() };
     const content = btoa(unescape(encodeURIComponent(JSON.stringify(data, null, 2))));
     const res = await fetch('https://api.github.com/repos/' + GITHUB_REPO + '/contents/' + GITHUB_FILE, {
       method: 'PUT',
@@ -2890,8 +2892,83 @@ function unlinkAwardGame(nomeAward) {
   buildGameAwards();
 }
 
+function getAwardsExtra() {
+  try { return JSON.parse(localStorage.getItem('awards_extra_v1') || '{}'); } catch(e) { return {}; }
+}
+
+function openAwardYearModal(year) {
+  if (!isEditMode) { alert("⚠️ Entre com a senha de edição para fazer alterações."); return; }
+  document.getElementById('award-year-modal')?.remove();
+  const cur = year ? (getAwardsExtra()[year] || {}) : {};
+  const titles = [];
+  if (cur.goty) titles.push(cur.goty);
+  (cur.nominees || []).forEach(n => titles.push(n));
+  while (titles.length < 6) titles.push('');
+  const esc = v => String(v || '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  const inp = 'background:var(--surface2);border:1px solid var(--border);border-radius:8px;color:var(--text);font-family:inherit;font-size:13px;padding:8px 12px;outline:none';
+  const modal = document.createElement('div');
+  modal.id = 'award-year-modal';
+  modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:300;display:flex;align-items:center;justify-content:center;padding:20px';
+  modal.innerHTML = `<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;width:100%;max-width:480px;max-height:90vh;overflow-y:auto">
+    <h3 style="font-size:15px;margin-bottom:12px">${year ? 'Editar' : 'Adicionar'} The Game Awards</h3>
+    <label style="font-size:12px;color:var(--muted)">Ano</label>
+    <input type="number" id="aw-year" value="${year || ''}" ${year ? 'readonly' : ''} placeholder="2026" style="${inp};width:100%;margin:4px 0 14px">
+    <label style="font-size:12px;color:var(--muted)">Os 6 indicados (marque 🏆 o vencedor, quando houver)</label>
+    <div style="display:flex;flex-direction:column;gap:8px;margin-top:6px">
+      ${titles.slice(0,6).map((t,i) => `<div style="display:flex;gap:8px;align-items:center">
+        <input type="radio" name="aw-winner" value="${i}" ${(i===0 && cur.goty) ? 'checked' : ''} title="Vencedor (GOTY)">
+        <input type="text" class="aw-title" value="${esc(t)}" placeholder="Jogo ${i+1}" style="${inp};flex:1">
+      </div>`).join('')}
+    </div>
+    <label style="font-size:12px;color:var(--muted);display:block;margin-top:10px"><input type="radio" name="aw-winner" value="" ${cur.goty ? '' : 'checked'}> Sem vencedor ainda</label>
+    <div style="margin-top:16px;display:flex;gap:8px;justify-content:flex-end">
+      <button onclick="document.getElementById('award-year-modal').remove()" style="padding:8px 16px;border-radius:8px;background:transparent;border:1px solid var(--border);color:var(--muted);font-family:inherit;cursor:pointer">Cancelar</button>
+      <button onclick="saveAwardYear()" style="padding:8px 16px;border-radius:8px;background:var(--accent);border:none;color:#fff;font-family:inherit;font-weight:600;cursor:pointer">Salvar</button>
+    </div>
+  </div>`;
+  document.body.appendChild(modal);
+  modal.addEventListener('click', e => { if (e.target === modal) modal.remove(); });
+}
+
+function saveAwardYear() {
+  if (!isEditMode) { alert("⚠️ Entre com a senha de edição para fazer alterações."); return; }
+  const year = document.getElementById('aw-year').value.trim();
+  if (!/^\d{4}$/.test(year)) { alert('Informe um ano válido (ex.: 2026).'); return; }
+  if (INITIAL_DATA.game_awards[year]) { alert('Esse ano já existe na lista fixa.'); return; }
+  const titles = [...document.querySelectorAll('#award-year-modal .aw-title')].map(i => i.value.trim());
+  const w = document.querySelector('#award-year-modal input[name="aw-winner"]:checked')?.value;
+  const wi = (w === '' || w === undefined) ? -1 : parseInt(w);
+  const goty = (wi >= 0 && titles[wi]) ? titles[wi] : '';
+  const nominees = titles.filter((t, i) => t && i !== (goty ? wi : -1));
+  if (!goty && !nominees.length) { alert('Informe ao menos um jogo.'); return; }
+  const extra = getAwardsExtra();
+  extra[year] = { goty, nominees };
+  localStorage.setItem('awards_extra_v1', JSON.stringify(extra));
+  save();
+  document.getElementById('award-year-modal')?.remove();
+  buildGameAwards();
+}
+
+function deleteAwardYear(year) {
+  if (!isEditMode) { alert("⚠️ Entre com a senha de edição para fazer alterações."); return; }
+  if (!confirm('Excluir o Game Awards ' + year + '?')) return;
+  const extra = getAwardsExtra();
+  delete extra[year];
+  localStorage.setItem('awards_extra_v1', JSON.stringify(extra));
+  save();
+  buildGameAwards();
+}
+
 function buildGameAwards() {
-  const awards = INITIAL_DATA.game_awards;
+  const awards = { ...INITIAL_DATA.game_awards };
+  const extra = getAwardsExtra();
+  Object.entries(extra).forEach(([y, v]) => {
+    if (awards[y]) return;
+    const list = [];
+    if (v.goty) list.push({ pos: 'GOTY', jogo: v.goty });
+    (v.nominees || []).forEach((n, i) => list.push({ pos: 'Indicado ' + (i + 2), jogo: n }));
+    awards[y] = list;
+  });
   const years = Object.keys(awards).sort((a,b) => b-a);
   const el = document.getElementById('awards-content');
 
@@ -2900,7 +2977,7 @@ function buildGameAwards() {
 
   function getGameChip(nome) {
     let found = awardsLinks[nome] ? games.find(g => g.id === awardsLinks[nome]) : null;
-    if (!found) found = games.find(g => g.nome.toLowerCase().trim() === nome.toLowerCase().trim());
+    if (!found) { const nk = normRankName(nome); found = games.find(g => normRankName(g.nome) === nk); }
     let border, title, cursor, onclick;
     if (!found) {
       border = '2px solid var(--muted)'; title = 'Não está na coleção — clique para vincular'; cursor = 'pointer';
@@ -2916,17 +2993,22 @@ function buildGameAwards() {
     return `<span class="nominee-chip" ${onclick} title="${title}" style="border:${border};cursor:${cursor}">${nome}${unlinkBtn}</span>`;
   }
 
-  el.innerHTML = years.map(year => {
+  const addBar = `<div style="margin-bottom:16px"><button onclick="openAwardYearModal()" style="padding:9px 16px;border-radius:8px;background:var(--accent);border:none;color:#fff;font-family:inherit;font-weight:600;cursor:pointer">＋ Adicionar ano</button></div>`;
+  el.innerHTML = addBar + years.map(year => {
     const entries = awards[year];
     const goty = entries.find(e => e.pos === 'GOTY');
     const nominees = entries.filter(e => e.pos !== 'GOTY');
-    if (!goty) return '';
+    const isExtra = !!extra[year] && !INITIAL_DATA.game_awards[year];
+    if (!goty && !nominees.length) return '';
+    const editBtns = isExtra ? `<span style="float:right;display:flex;gap:6px;font-size:12px">
+        <button onclick="openAwardYearModal('${year}')" style="padding:3px 10px;border-radius:6px;background:var(--surface3);border:1px solid var(--border);color:var(--text);cursor:pointer;font-family:inherit">✏️ Editar</button>
+        <button onclick="deleteAwardYear('${year}')" style="padding:3px 10px;border-radius:6px;background:var(--surface3);border:1px solid var(--border);color:var(--red);cursor:pointer;font-family:inherit">🗑️</button></span>` : '';
     return `<div class="goty-card">
-      <div class="goty-year">🎖️ THE GAME AWARDS ${year}</div>
-      <div style="margin-bottom:10px;display:flex;align-items:center;gap:8px">
+      <div class="goty-year">🎖️ THE GAME AWARDS ${year}${editBtns}</div>
+      ${goty ? `<div style="margin-bottom:10px;display:flex;align-items:center;gap:8px">
         <span style="color:var(--gold);font-size:13px;font-weight:700">🏆 GOTY</span>
         ${getGameChip(goty.jogo)}
-      </div>
+      </div>` : `<div style="margin-bottom:10px;color:var(--muted);font-size:12px">Vencedor ainda não definido</div>`}
       ${nominees.length ? `<div class="goty-nominees">${nominees.map(n => getGameChip(n.jogo)).join('')}</div>` : ''}
     </div>`;
   }).join('');
