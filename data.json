@@ -8543,6 +8543,17 @@
     "jogados|2021|LEGO Marvel's Avengers": 244,
     "jogados|2026|Uncharted 4: A Thief's End": 328
   },
-  "awards_extra": {},
-  "last_updated": "2026-12-11T15:10:39.275Z"
+  "awards_extra": {
+    "2026": {
+      "goty": "Grand Theft Auto VI",
+      "nominees": [
+        "007: First Light",
+        "Control Resonant",
+        "Phantom Blade Zero",
+        "Resident Evil Requiem",
+        "The Legend of Zelda: Ocarina of Time"
+      ]
+    }
+  },
+  "last_updated": "2026-12-11T15:11:23.822Z"
 }
