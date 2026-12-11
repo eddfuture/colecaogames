@@ -1293,23 +1293,6 @@
       "revisitar": false
     },
     {
-      "id": 77,
-      "nome": "Hades II",
-      "plataforma": "Steam",
-      "lancamento": 2025,
-      "genero": "Roguelike",
-      "subgenero": "Dungeon Crawler",
-      "tempo": "35",
-      "status": "2 - Não jogado",
-      "quando": null,
-      "nota": null,
-      "midia": "Digital",
-      "categoria": "GAME AWARDS",
-      "favorito": false,
-      "trilha": false,
-      "revisitar": false
-    },
-    {
       "id": 79,
       "nome": "Metal Gear Solid V: The Phantom Pain",
       "plataforma": "PSN",
@@ -6992,7 +6975,6 @@
     "74": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvq0Zt0HHDgxTV20KUc1gXHx-gR68ZdSHvQ9ZJQWUTbw&s=10",
     "75": "https://preview.redd.it/control-ultimate-edition-cover-recreation-v0-h7qzlwl8jtg51.png?auto=webp&s=fba6669531cd0955dfc45658e9dab99362d01aee",
     "76": "https://store-images.s-microsoft.com/image/apps.18860.66773763610413114.5c7115ed-b566-4d24-80ce-7027cb5b7c3e.e1d91fd3-d9ed-4be4-aedf-437e5d9820fe",
-    "77": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHrwBeejkk4OZ5WBGeaF2_3s4ZHGaFZ0tsbkeQ8nwQ2dr_l94Zg946ZiU&s=10",
     "79": "https://store-images.s-microsoft.com/image/apps.24111.65806558541457305.a0ff0982-eced-4bfd-bb78-5ba7a73376c4.8173048f-456f-4928-bfcc-268f5002a41c",
     "80": "https://m.media-amazon.com/images/M/MV5BM2Y1MWJiZTktZGUyYS00ZGM4LWEzYmQtM2ZkMzY1ZGE5YWM3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "81": "https://upload.wikimedia.org/wikipedia/pt/6/60/PlayerUnknown%E2%80%99s_Battlegrounds_cover.jpg",
@@ -8561,5 +8543,5 @@
     "jogados|2021|LEGO Marvel's Avengers": 244,
     "jogados|2026|Uncharted 4: A Thief's End": 328
   },
-  "last_updated": "2026-12-11T13:43:02.891Z"
+  "last_updated": "2026-12-11T13:43:12.554Z"
 }
