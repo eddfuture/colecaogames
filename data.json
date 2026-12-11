@@ -6840,6 +6840,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1796995570285,
+      "nome": "007: First Light",
+      "plataforma": "PlayStation 5",
+      "lancamento": 2026,
+      "genero": "Ação",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8482,5 +8499,5 @@
     "jogados|2021|LEGO Marvel's Avengers": 244,
     "jogados|2026|Uncharted 4: A Thief's End": 328
   },
-  "last_updated": "2026-12-11T13:25:51.346Z"
+  "last_updated": "2026-12-11T13:26:12.697Z"
 }
