@@ -6866,8 +6866,8 @@
       "plataforma": "PlayStation 5",
       "lancamento": 2026,
       "genero": "Roguelike",
-      "subgenero": null,
-      "tempo": null,
+      "subgenero": "Roguelike",
+      "tempo": "18",
       "status": "2 - Não jogado",
       "quando": null,
       "nota": null,
@@ -6875,7 +6875,8 @@
       "categoria": null,
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1796995599565,
@@ -8572,5 +8573,5 @@
     "jogados|2021|LEGO Marvel's Avengers": 244,
     "jogados|2026|Uncharted 4: A Thief's End": 328
   },
-  "last_updated": "2026-12-11T13:32:16.859Z"
+  "last_updated": "2026-12-11T13:32:19.734Z"
 }
