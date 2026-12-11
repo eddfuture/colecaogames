@@ -6857,6 +6857,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1796995584769,
+      "nome": "Saros",
+      "plataforma": "PlayStation 5",
+      "lancamento": 2026,
+      "genero": "Roguelike",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8499,5 +8516,5 @@
     "jogados|2021|LEGO Marvel's Avengers": 244,
     "jogados|2026|Uncharted 4: A Thief's End": 328
   },
-  "last_updated": "2026-12-11T13:26:12.697Z"
+  "last_updated": "2026-12-11T13:26:26.785Z"
 }
