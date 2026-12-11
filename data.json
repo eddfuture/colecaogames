@@ -6884,8 +6884,8 @@
       "plataforma": "PlayStation 5",
       "lancamento": 2026,
       "genero": "Tiro",
-      "subgenero": null,
-      "tempo": null,
+      "subgenero": "FPS",
+      "tempo": "13",
       "status": "2 - Não jogado",
       "quando": null,
       "nota": null,
@@ -6893,7 +6893,8 @@
       "categoria": null,
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1796995650697,
@@ -8578,5 +8579,5 @@
     "jogados|2021|LEGO Marvel's Avengers": 244,
     "jogados|2026|Uncharted 4: A Thief's End": 328
   },
-  "last_updated": "2026-12-11T13:36:32.244Z"
+  "last_updated": "2026-12-11T13:37:02.146Z"
 }
