@@ -6820,7 +6820,7 @@
       "quando": null,
       "nota": null,
       "midia": "Física",
-      "categoria": null,
+      "categoria": "GAME AWARDS",
       "favorito": false,
       "trilha": false,
       "revisitar": false,
@@ -8556,5 +8556,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-15T15:11:14.266Z"
+  "last_updated": "2026-12-15T15:12:40.983Z"
 }
