@@ -6671,12 +6671,12 @@
       "lancamento": 2026,
       "genero": "Ação",
       "subgenero": "Mundo Aberto",
-      "tempo": null,
+      "tempo": "200",
       "status": "2 - Não jogado",
       "quando": null,
       "nota": null,
       "midia": "Física",
-      "categoria": null,
+      "categoria": "GAME AWARDS",
       "favorito": false,
       "trilha": false,
       "revisitar": false,
@@ -8556,5 +8556,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-15T15:12:40.983Z"
+  "last_updated": "2026-12-15T15:12:53.629Z"
 }
