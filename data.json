@@ -1117,7 +1117,7 @@
       "quando": null,
       "nota": null,
       "midia": "Digital",
-      "categoria": null,
+      "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
       "revisitar": false,
@@ -8579,5 +8579,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:46:19.381Z"
+  "last_updated": "2026-12-16T18:46:28.323Z"
 }
