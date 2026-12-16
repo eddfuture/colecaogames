@@ -98,10 +98,11 @@
       "quando": null,
       "nota": null,
       "midia": "Física",
-      "categoria": null,
+      "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 7,
@@ -8579,5 +8580,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:46:31.811Z"
+  "last_updated": "2026-12-16T18:46:45.705Z"
 }
