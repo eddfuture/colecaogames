@@ -6942,6 +6942,23 @@
       "trilha": false,
       "revisitar": false,
       "replay": false
+    },
+    {
+      "id": 1797447574033,
+      "nome": "God of War: Laufey",
+      "plataforma": "PlayStation 5",
+      "lancamento": 2027,
+      "genero": "Ação",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8602,5 +8619,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:58:25.716Z"
+  "last_updated": "2026-12-16T18:59:36.036Z"
 }
