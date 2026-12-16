@@ -6608,7 +6608,7 @@
       "lancamento": 2025,
       "genero": "RPG",
       "subgenero": "J-RPG",
-      "tempo": null,
+      "tempo": "42",
       "status": "2 - Não jogado",
       "quando": null,
       "nota": null,
@@ -8602,5 +8602,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:57:28.989Z"
+  "last_updated": "2026-12-16T18:57:57.293Z"
 }
