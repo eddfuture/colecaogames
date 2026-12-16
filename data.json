@@ -945,10 +945,11 @@
       "quando": null,
       "nota": null,
       "midia": "Digital",
-      "categoria": null,
+      "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 56,
@@ -8601,5 +8602,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:54:12.605Z"
+  "last_updated": "2026-12-16T18:54:17.627Z"
 }
