@@ -6667,7 +6667,7 @@
       "quando": null,
       "nota": null,
       "midia": "Física",
-      "categoria": "PRIORIDADE",
+      "categoria": "MUST-DO 27",
       "favorito": false,
       "trilha": false,
       "revisitar": false,
@@ -8602,5 +8602,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:54:17.627Z"
+  "last_updated": "2026-12-16T18:57:07.482Z"
 }
