@@ -1120,7 +1120,7 @@
       "quando": null,
       "nota": null,
       "midia": "Digital",
-      "categoria": "PRIORIDADE",
+      "categoria": "MUST-DO 27",
       "favorito": false,
       "trilha": false,
       "revisitar": false,
@@ -8621,5 +8621,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T19:01:03.291Z"
+  "last_updated": "2026-12-16T19:03:29.507Z"
 }
