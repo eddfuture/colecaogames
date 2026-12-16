@@ -564,10 +564,11 @@
       "quando": null,
       "nota": null,
       "midia": "Digital",
-      "categoria": null,
+      "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 34,
@@ -8577,5 +8578,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:45:49.687Z"
+  "last_updated": "2026-12-16T18:46:14.304Z"
 }
