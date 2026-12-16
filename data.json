@@ -6897,6 +6897,23 @@
       "trilha": false,
       "revisitar": false,
       "replay": false
+    },
+    {
+      "id": 1797442703276,
+      "nome": "Hyrule Warriors: Age of Calamity - Definitive Edition (Nintendo Switch 2 Edition)",
+      "plataforma": "Nintendo Switch 2",
+      "lancamento": 2027,
+      "genero": "Estratégia",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8556,5 +8573,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-15T15:12:53.629Z"
+  "last_updated": "2026-12-16T17:38:25.288Z"
 }
