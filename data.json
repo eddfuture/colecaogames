@@ -134,7 +134,7 @@
       "quando": null,
       "nota": null,
       "midia": "Física",
-      "categoria": null,
+      "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
       "revisitar": false,
@@ -8582,5 +8582,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:47:30.005Z"
+  "last_updated": "2026-12-16T18:47:34.584Z"
 }
