@@ -376,10 +376,11 @@
       "quando": null,
       "nota": null,
       "midia": "Emulador",
-      "categoria": null,
+      "categoria": "GAME AWARDS",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 23,
@@ -8576,5 +8577,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:45:30.291Z"
+  "last_updated": "2026-12-16T18:45:44.688Z"
 }
