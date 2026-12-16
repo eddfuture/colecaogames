@@ -525,10 +525,11 @@
       "quando": null,
       "nota": null,
       "midia": "Emulador",
-      "categoria": null,
+      "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 31,
@@ -8597,5 +8598,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-16T18:52:54.707Z"
+  "last_updated": "2026-12-16T18:53:00.159Z"
 }
