@@ -726,23 +726,6 @@
       "revisitar": false
     },
     {
-      "id": 43,
-      "nome": "Phoenix Wright: Ace Attorney Trilogy",
-      "plataforma": "Steam",
-      "lancamento": 2014,
-      "genero": "Aventura",
-      "subgenero": "Visual Novel",
-      "tempo": "60",
-      "status": "2 - Não jogado",
-      "quando": null,
-      "nota": null,
-      "midia": "Digital",
-      "categoria": null,
-      "favorito": false,
-      "trilha": false,
-      "revisitar": false
-    },
-    {
       "id": 44,
       "nome": "Prince of Persia: The Sands of Time",
       "plataforma": "Steam",
@@ -6934,7 +6917,6 @@
     "39": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxLbyw1xGXsSSXFpqyDn9YJjsbxfiDsUxp1HiJm7_Aiw&s=10",
     "40": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_ZwgeytDyejjAph4imkeD42lIyB6dj8-O7qifJUiYbUtCzM34iuJAqfxb&s=10",
     "42": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Persona_5_Scramble.jpg/250px-Persona_5_Scramble.jpg",
-    "43": "https://upload.wikimedia.org/wikipedia/en/a/a9/PhoenixWrightTrilogy.png",
     "44": "https://upload.wikimedia.org/wikipedia/pt/8/85/Prince-of-Persia-The-Sands-of-Time-Cover.jpg",
     "45": "https://upload.wikimedia.org/wikipedia/en/f/f8/Prince_of_Persia_-_The_Two_Thrones_%28game_box_art%29.jpg",
     "46": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqGdmUzs0ZMEzRNUJAfZ9I3btSunjn0DpznnV-7kqTbg&s=10",
@@ -8547,5 +8529,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:09:10.845Z"
+  "last_updated": "2026-12-21T20:10:27.849Z"
 }
