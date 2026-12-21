@@ -2194,7 +2194,7 @@
     {
       "id": 135,
       "nome": "Like a Dragon: Ishin!",
-      "plataforma": "PSN",
+      "plataforma": "Steam",
       "lancamento": 2023,
       "genero": "RPG",
       "subgenero": "Action RPG",
@@ -2206,7 +2206,8 @@
       "categoria": null,
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 136,
@@ -8531,5 +8532,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:14:58.388Z"
+  "last_updated": "2026-12-21T20:21:33.835Z"
 }
