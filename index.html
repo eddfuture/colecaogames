@@ -1154,6 +1154,12 @@
             <h3>Jogos Zerados por Ano</h3>
             <canvas id="chart-g-anojogado" style="max-height:280px"></canvas>
           </div>
+          <!-- Não jogados por duração -->
+          <div class="chart-card" style="grid-column:1/-1">
+            <h3>Não Jogados por Duração (tempo de jogo)</h3>
+            <canvas id="chart-g-duracao" style="max-height:300px"></canvas>
+            <div id="duracao-info" style="font-size:12px;color:var(--muted);margin-top:8px;text-align:center"></div>
+          </div>
           <!-- Comparativo ano a ano -->
           <div class="chart-card" style="grid-column:1/-1">
             <h3>Comparativo Ano a Ano</h3>
@@ -3435,6 +3441,49 @@ function buildGraficos() {
   _charts['g-anojogado'] = new Chart(document.getElementById('chart-g-anojogado'), vbarOpts(
     jogosEntries.map(e=>e[0]), jogosEntries.map(e=>e[1]), '#4ef5a0'
   ));
+
+  // Não jogados por duração (gráfico em linha)
+  destroyChart('g-duracao');
+  const faixas = [
+    ['Até 5h', 0, 5], ['6–10h', 5, 10], ['11–15h', 10, 15], ['16–20h', 15, 20], ['21–25h', 20, 25],
+    ['26–30h', 25, 30], ['31–40h', 30, 40], ['41–50h', 40, 50], ['51–70h', 50, 70], ['71h+', 70, Infinity]
+  ];
+  const faixaGames = faixas.map(() => []);
+  let semTempo = 0, totalHoras = 0;
+  games.filter(g => g.status === '2 - Não jogado').forEach(g => {
+    const t = parseFloat(String(g.tempo ?? '').replace(',', '.'));
+    if (!t || t <= 0) { semTempo++; return; }
+    totalHoras += t;
+    const i = faixas.findIndex(f => t > f[1] && t <= f[2]);
+    if (i >= 0) faixaGames[i].push(g.nome + ' (' + t + 'h)');
+  });
+  _charts['g-duracao'] = new Chart(document.getElementById('chart-g-duracao'), {
+    type: 'line',
+    data: {
+      labels: faixas.map(f => f[0]),
+      datasets: [{
+        label: 'Jogos não jogados', data: faixaGames.map(a => a.length),
+        borderColor: '#9aa0b4', backgroundColor: 'rgba(154,160,180,0.18)', fill: true, tension: 0.3,
+        pointBackgroundColor: '#9aa0b4', pointRadius: 5, pointHoverRadius: 7, borderWidth: 3
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: false },
+        tooltip: { callbacks: { afterBody: items => {
+          const l = faixaGames[items[0].dataIndex];
+          return l.slice(0, 10).concat(l.length > 10 ? ['… +' + (l.length - 10)] : []);
+        } } }
+      },
+      scales: {
+        x: { grid: { display: false }, ticks: { color: textColor } },
+        y: { beginAtZero: true, grid: { color: gridColor }, ticks: { color: textColor, precision: 0 }, title: { display: true, text: 'Nº de jogos', color: textColor } }
+      }
+    }
+  });
+  const infoEl = document.getElementById('duracao-info');
+  if (infoEl) infoEl.textContent = 'Total a jogar: ' + Math.round(totalHoras) + 'h' + (semTempo ? ' · ' + semTempo + ' sem tempo informado (não contam)' : '');
 
   // Comparativo ano a ano (últimos 4 anos válidos)
   destroyChart('g-comparativo');
