@@ -6351,24 +6351,6 @@
       "replay": false
     },
     {
-      "id": 1782495231087,
-      "nome": "O Enigma do Medo",
-      "plataforma": "Steam",
-      "lancamento": 2024,
-      "genero": "Puzzle",
-      "subgenero": "Mistérios",
-      "tempo": "20",
-      "status": "2 - Não jogado",
-      "quando": null,
-      "nota": null,
-      "midia": "Digital",
-      "categoria": null,
-      "favorito": false,
-      "trilha": false,
-      "revisitar": false,
-      "replay": false
-    },
-    {
       "id": 1782495498440,
       "nome": "Grand Theft Auto III",
       "plataforma": "Steam",
@@ -7347,7 +7329,6 @@
     "1782494711782": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCIwBAqIlg3KhXKAT05bYRJfBKdVadrKTKGB-N-2FcOkvNbg4lf_LqEShf&s=10",
     "1782494678515": "https://imgproxy.eneba.games/-_rLFKV0keIz0bTFGLn3nz7MNC2N5ZdiwZnjurKhTpk/rs:fit:600/ar:1/czM6Ly9wcm9kdWN0/cy5lbmViYS5nYW1l/cy9wcm9kdWN0cy9m/Z25kbWVwcWJyd20w/Z2lyMWlvei5qcGc",
     "1782495000552": "https://upload.wikimedia.org/wikipedia/en/0/04/Look_Outside_Game_Title_Banner.jpg",
-    "1782495231087": "https://upload.wikimedia.org/wikipedia/pt/7/7e/Arte_promocional_de_Enigma_do_Medo.jpg",
     "1782495523767": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy0efFWaZKXUh3d34nJcyqc86sL1g9W-C6nLzu7euESEIn4h1UTtk-ZJc8&s=10",
     "1782495498440": "https://upload.wikimedia.org/wikipedia/pt/c/cc/Grand_Theft_Auto_III_capa.png",
     "1785240976716": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3hDv4Z3OOelsjbaxHbrgmGjRpLG5SRePZcPL9Dm5b5MgNn4l_uP53JHM&s=10",
@@ -8603,5 +8584,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:06:48.634Z"
+  "last_updated": "2026-12-21T20:07:02.697Z"
 }
