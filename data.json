@@ -709,24 +709,6 @@
       "replay": false
     },
     {
-      "id": 41,
-      "nome": "Outer Wilds",
-      "plataforma": "Steam",
-      "lancamento": 2019,
-      "genero": "Aventura",
-      "subgenero": "Mistérios",
-      "tempo": "16",
-      "status": "2 - Não jogado",
-      "quando": null,
-      "nota": null,
-      "midia": "Digital",
-      "categoria": "PRIORIDADE",
-      "favorito": false,
-      "trilha": false,
-      "revisitar": false,
-      "replay": false
-    },
-    {
       "id": 42,
       "nome": "Persona 5: Strikers",
       "plataforma": "PSN",
@@ -7004,7 +6986,6 @@
     "38": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs6L8_mFewDGbToGyqlvBeB5_y9gLQnwkJMM-JgiVM2w&s=10",
     "39": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxLbyw1xGXsSSXFpqyDn9YJjsbxfiDsUxp1HiJm7_Aiw&s=10",
     "40": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_ZwgeytDyejjAph4imkeD42lIyB6dj8-O7qifJUiYbUtCzM34iuJAqfxb&s=10",
-    "41": "https://cdn.displate.com/artwork/270x380/2025-12-30/bd5fe71e-a1b3-45be-8427-474999702381.jpg",
     "42": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Persona_5_Scramble.jpg/250px-Persona_5_Scramble.jpg",
     "43": "https://upload.wikimedia.org/wikipedia/en/a/a9/PhoenixWrightTrilogy.png",
     "44": "https://upload.wikimedia.org/wikipedia/pt/8/85/Prince-of-Persia-The-Sands-of-Time-Cover.jpg",
@@ -8622,5 +8603,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:02:11.918Z"
+  "last_updated": "2026-12-21T20:06:48.634Z"
 }
