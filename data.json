@@ -1354,7 +1354,7 @@
     {
       "id": 84,
       "nome": "Stray",
-      "plataforma": "Steam",
+      "plataforma": "PSN",
       "lancamento": 2022,
       "genero": "Aventura",
       "subgenero": "Plataforma",
@@ -1366,7 +1366,8 @@
       "categoria": "GAME AWARDS",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 85,
@@ -8528,5 +8529,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:14:03.129Z"
+  "last_updated": "2026-12-21T20:14:14.764Z"
 }
