@@ -1719,10 +1719,10 @@
       "lancamento": 2024,
       "genero": "Aventura",
       "subgenero": "Ficção Interativa",
-      "tempo": "26",
-      "status": "2 - Não jogado",
+      "tempo": "0",
+      "status": "3 - Concluído",
       "quando": null,
-      "nota": null,
+      "nota": "5 - Perfeito",
       "midia": "Física",
       "categoria": null,
       "favorito": false,
@@ -8622,5 +8622,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:01:01.543Z"
+  "last_updated": "2026-12-21T20:01:33.085Z"
 }
