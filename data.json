@@ -6856,6 +6856,23 @@
       "trilha": false,
       "revisitar": false,
       "replay": false
+    },
+    {
+      "id": 1797884041127,
+      "nome": "Untitled Goose Game",
+      "plataforma": "PSN",
+      "lancamento": 2019,
+      "genero": "Puzzle",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Digital",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8511,5 +8528,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:11:48.104Z"
+  "last_updated": "2026-12-21T20:14:03.129Z"
 }
