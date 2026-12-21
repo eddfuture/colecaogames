@@ -1632,15 +1632,16 @@
       "lancamento": 2018,
       "genero": "RPG",
       "subgenero": "J-RPG",
-      "tempo": "240",
-      "status": "2 - Não jogado",
+      "tempo": "-3",
+      "status": "3 - Concluído",
       "quando": null,
-      "nota": null,
+      "nota": "5 - Perfeito",
       "midia": "Física",
       "categoria": null,
       "favorito": true,
       "trilha": true,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 98,
@@ -8621,5 +8622,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T19:58:55.674Z"
+  "last_updated": "2026-12-21T20:01:01.543Z"
 }
