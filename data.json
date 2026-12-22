@@ -6847,8 +6847,8 @@
       "plataforma": "PSN",
       "lancamento": 2024,
       "genero": "RPG",
-      "subgenero": null,
-      "tempo": null,
+      "subgenero": "J-RPG",
+      "tempo": "35",
       "status": "2 - Não jogado",
       "quando": null,
       "nota": null,
@@ -6856,7 +6856,8 @@
       "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1797946338407,
@@ -7372,7 +7373,8 @@
     "1796995599565": "https://store-images.s-microsoft.com/image/apps.47382.14606983242495280.7a95c655-a51d-4b64-a446-db484acd0c0a.1875832f-4b04-488c-a8d7-24b4ec8dc31f",
     "1797442703276": "https://criticalhits.com.br/wp-content/uploads/2026/12/hyrule-warriors-age-of-calamity-ganha-edicao-definitiva-em-fevereiro-3-910x1365.jpg",
     "1797447574033": "https://m.media-amazon.com/images/M/MV5BMGE2OTVjMzMtY2I0Zi00OWNhLWJlMGEtYzIwYWEwODgxYjNmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "1797884041127": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB2pgBogSQ0NDNQ217auSYhOYdHEJBl9BqzV94FMKhe0GelmoKirV64bg&s=10"
+    "1797884041127": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB2pgBogSQ0NDNQ217auSYhOYdHEJBl9BqzV94FMKhe0GelmoKirV64bg&s=10",
+    "1797946304055": "https://store-images.s-microsoft.com/image/apps.34305.14629878266890453.a425d47b-37ec-45a9-b670-3b55698af831.484b9e36-05b7-465e-82fc-53ffb0c47323"
   },
   "rankings_jogados": {
     "2020": [
@@ -8596,5 +8598,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T13:35:09.117Z"
+  "last_updated": "2026-12-22T13:38:26.587Z"
 }
