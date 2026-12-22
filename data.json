@@ -6925,6 +6925,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1797946506698,
+      "nome": "Warhammer 40,000: Space Marine 2",
+      "plataforma": "PSN",
+      "lancamento": 2024,
+      "genero": "Tiro",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Digital",
+      "categoria": "PRIORIDADE",
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8579,5 +8596,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T13:34:39.123Z"
+  "last_updated": "2026-12-22T13:35:09.117Z"
 }
