@@ -6938,8 +6938,8 @@
       "plataforma": "Steam",
       "lancamento": 2005,
       "genero": "Aventura",
-      "subgenero": null,
-      "tempo": null,
+      "subgenero": "Plataforma",
+      "tempo": "12",
       "status": "2 - Não jogado",
       "quando": null,
       "nota": null,
@@ -6947,7 +6947,8 @@
       "categoria": "PRIORIDADE",
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     }
   ],
   "covers": {
@@ -7383,7 +7384,8 @@
     "1797946382158": "https://store-images.s-microsoft.com/image/apps.4132.14254372351363255.ac3906d1-13b6-4af0-a00a-e10c8a92007b.834fe893-324e-4c41-9740-bafed4026578",
     "1797946445674": "https://store-images.s-microsoft.com/image/apps.32236.14186314712076006.978d20b2-62d5-4e8b-b4ad-6c6161e1aeca.1e995cf5-0fb4-4783-8af0-71bd769e956f?w=720",
     "1797946476761": "https://m.media-amazon.com/images/M/MV5BYTZlMWYwMzItYmY2MC00Y2U1LWFjMjEtNGJkZWIyY2FhNDQ1XkEyXkFqcGc@._V1_.jpg",
-    "1797946506698": "https://store-images.s-microsoft.com/image/apps.939.13528912654162373.752dd58c-93b6-40eb-ba0f-2d5ce3229dff.c6499c2f-2c1f-4613-9031-089cbe7d35d9"
+    "1797946506698": "https://store-images.s-microsoft.com/image/apps.939.13528912654162373.752dd58c-93b6-40eb-ba0f-2d5ce3229dff.c6499c2f-2c1f-4613-9031-089cbe7d35d9",
+    "1797947998573": "https://store-images.s-microsoft.com/image/apps.59711.13561496157760288.f7bf4326-45d3-4a39-8977-2f5f5ce39a58.1565d463-b13f-4078-8fc4-9c0688d2fb21"
   },
   "rankings_jogados": {
     "2020": [
@@ -8607,5 +8609,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T14:00:00.575Z"
+  "last_updated": "2026-12-22T14:00:43.512Z"
 }
