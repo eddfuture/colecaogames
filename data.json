@@ -6865,8 +6865,8 @@
       "plataforma": "PSN",
       "lancamento": 2022,
       "genero": "Ação",
-      "subgenero": null,
-      "tempo": null,
+      "subgenero": "Mundo Aberto",
+      "tempo": "28",
       "status": "2 - Não jogado",
       "quando": null,
       "nota": null,
@@ -6874,7 +6874,8 @@
       "categoria": null,
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1797946382158,
@@ -7374,7 +7375,8 @@
     "1797442703276": "https://criticalhits.com.br/wp-content/uploads/2026/12/hyrule-warriors-age-of-calamity-ganha-edicao-definitiva-em-fevereiro-3-910x1365.jpg",
     "1797447574033": "https://m.media-amazon.com/images/M/MV5BMGE2OTVjMzMtY2I0Zi00OWNhLWJlMGEtYzIwYWEwODgxYjNmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "1797884041127": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB2pgBogSQ0NDNQ217auSYhOYdHEJBl9BqzV94FMKhe0GelmoKirV64bg&s=10",
-    "1797946304055": "https://store-images.s-microsoft.com/image/apps.34305.14629878266890453.a425d47b-37ec-45a9-b670-3b55698af831.484b9e36-05b7-465e-82fc-53ffb0c47323"
+    "1797946304055": "https://store-images.s-microsoft.com/image/apps.34305.14629878266890453.a425d47b-37ec-45a9-b670-3b55698af831.484b9e36-05b7-465e-82fc-53ffb0c47323",
+    "1797946338407": "https://static.wikia.nocookie.net/horizonzerodawn/images/e/e5/Horizon_Forbidden_West.jpg/revision/latest?cb=20220220003653&path-prefix=pt-br"
   },
   "rankings_jogados": {
     "2020": [
@@ -8598,5 +8600,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T13:38:26.587Z"
+  "last_updated": "2026-12-22T13:39:34.268Z"
 }
