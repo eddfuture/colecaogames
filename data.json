@@ -6931,6 +6931,23 @@
       "trilha": false,
       "revisitar": false,
       "replay": false
+    },
+    {
+      "id": 1797947998573,
+      "nome": "Psychonauts",
+      "plataforma": "Steam",
+      "lancamento": 2005,
+      "genero": "Aventura",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Digital",
+      "categoria": "PRIORIDADE",
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8590,5 +8607,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T13:59:23.198Z"
+  "last_updated": "2026-12-22T14:00:00.575Z"
 }
