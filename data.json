@@ -6840,6 +6840,23 @@
       "trilha": false,
       "revisitar": false,
       "replay": false
+    },
+    {
+      "id": 1797946304055,
+      "nome": "Dragon Quest III HD-2D",
+      "plataforma": "PSN",
+      "lancamento": 2024,
+      "genero": "RPG",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Digital",
+      "categoria": "PRIORIDADE",
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8494,5 +8511,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T12:55:51.129Z"
+  "last_updated": "2026-12-22T13:31:46.126Z"
 }
