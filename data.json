@@ -1144,23 +1144,6 @@
       "revisitar": false
     },
     {
-      "id": 72,
-      "nome": "A Plague Tale: Requiem",
-      "plataforma": "PSN",
-      "lancamento": 2022,
-      "genero": "Aventura",
-      "subgenero": "Ficção Interativa",
-      "tempo": "18",
-      "status": "2 - Não jogado",
-      "quando": null,
-      "nota": null,
-      "midia": "Digital",
-      "categoria": "GAME AWARDS",
-      "favorito": false,
-      "trilha": false,
-      "revisitar": false
-    },
-    {
       "id": 73,
       "nome": "Alan Wake II",
       "plataforma": "PSN",
@@ -7016,7 +6999,6 @@
     "69": "https://m.media-amazon.com/images/M/MV5BYmYxY2E3MjktYmIxNi00MGZiLWJlM2UtYjQ2ZTkwZDVmMDE2XkEyXkFqcGc@._V1_.jpg",
     "70": "https://upload.wikimedia.org/wikipedia/pt/8/84/Assassins_Creed_Odyssey_capa.png",
     "71": "https://upload.wikimedia.org/wikipedia/pt/7/70/Fallout_4_cover_art.jpg",
-    "72": "https://upload.wikimedia.org/wikipedia/pt/9/90/A_Plague_Tale_Requiem_capa.jpg",
     "73": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0-xZSTkdD-hVyTK0Z8wWwyFscfh3-supNWGacMf78UjW-uoVsA0wlw6s&s=10",
     "74": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvq0Zt0HHDgxTV20KUc1gXHx-gR68ZdSHvQ9ZJQWUTbw&s=10",
     "75": "https://preview.redd.it/control-ultimate-edition-cover-recreation-v0-h7qzlwl8jtg51.png?auto=webp&s=fba6669531cd0955dfc45658e9dab99362d01aee",
@@ -8608,5 +8590,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T13:42:24.759Z"
+  "last_updated": "2026-12-22T13:45:08.126Z"
 }
