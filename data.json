@@ -777,24 +777,6 @@
       "revisitar": false
     },
     {
-      "id": 47,
-      "nome": "Silent Hill 2 (2024)",
-      "plataforma": "PSN",
-      "lancamento": 2024,
-      "genero": "Terror",
-      "subgenero": "Psychological Horror",
-      "tempo": "18",
-      "status": "2 - Não jogado",
-      "quando": null,
-      "nota": null,
-      "midia": "Digital",
-      "categoria": "PRIORIDADE",
-      "favorito": false,
-      "trilha": false,
-      "revisitar": false,
-      "replay": false
-    },
-    {
       "id": 48,
       "nome": "Sleeping Dogs: Definitive Edition",
       "plataforma": "Steam",
@@ -6923,7 +6905,6 @@
     "44": "https://upload.wikimedia.org/wikipedia/pt/8/85/Prince-of-Persia-The-Sands-of-Time-Cover.jpg",
     "45": "https://upload.wikimedia.org/wikipedia/en/f/f8/Prince_of_Persia_-_The_Two_Thrones_%28game_box_art%29.jpg",
     "46": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqGdmUzs0ZMEzRNUJAfZ9I3btSunjn0DpznnV-7kqTbg&s=10",
-    "47": "https://upload.wikimedia.org/wikipedia/pt/1/18/Silent_Hill_2_2024_capa.png",
     "48": "https://store-images.s-microsoft.com/image/apps.27657.69516029925336975.e3cb0155-71cd-4799-bed4-63da86cce109.61267421-c294-418d-98ad-81f696989b4f",
     "49": "https://upload.wikimedia.org/wikipedia/pt/9/95/The_Last_Guardian_capa.png",
     "50": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6uLR4redvmfNosNDCl-EDlVMZxl22QgUSzZw1vbw5uRAoAcYuhR9JCes&s=10",
@@ -8532,5 +8513,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-21T20:21:33.835Z"
+  "last_updated": "2026-12-22T12:54:15.290Z"
 }
