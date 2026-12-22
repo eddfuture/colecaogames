@@ -6908,6 +6908,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1797946476761,
+      "nome": "Tomb Raider IV-VI Remastered",
+      "plataforma": "PSN",
+      "lancamento": 2025,
+      "genero": "Ação",
+      "subgenero": null,
+      "tempo": null,
+      "status": "2 - Não jogado",
+      "quando": null,
+      "nota": null,
+      "midia": "Digital",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8562,5 +8579,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-22T13:34:07.690Z"
+  "last_updated": "2026-12-22T13:34:39.123Z"
 }
