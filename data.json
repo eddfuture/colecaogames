@@ -7845,90 +7845,86 @@
       },
       {
         "pos": "🥉",
-        "jogo": "Animal Crossing: New Horizons"
-      },
-      {
-        "pos": "4º",
         "jogo": "The Legend of Zelda: Ocarina of Time (2026)"
       },
       {
-        "pos": "5º",
+        "pos": "4º",
         "jogo": "The Legend of Zelda: Majora's Mask"
       },
       {
-        "pos": "6º",
+        "pos": "5º",
         "jogo": "The Legend of Zelda: Ocarina of Time"
       },
       {
-        "pos": "7º",
+        "pos": "6º",
         "jogo": "Death Stranding 2: On the Beach"
       },
       {
-        "pos": "8º",
+        "pos": "7º",
         "jogo": "Undertale"
       },
       {
-        "pos": "9º",
+        "pos": "8º",
         "jogo": "Uncharted 4: A Thief's End"
       },
       {
-        "pos": "10º",
+        "pos": "9º",
         "jogo": "Resident Evil (Origins Collection)"
       },
       {
-        "pos": "11º",
+        "pos": "10º",
         "jogo": "Lies of P"
       },
       {
-        "pos": "12º",
+        "pos": "11º",
         "jogo": "Metroid Prime 4: Beyond"
       },
       {
-        "pos": "13º",
+        "pos": "12º",
         "jogo": "Star Fox (2026)"
       },
       {
-        "pos": "14º",
+        "pos": "13º",
         "jogo": "Star Fox 64"
       },
       {
-        "pos": "15º",
+        "pos": "14º",
         "jogo": "Shadow of the Colossus"
       },
       {
-        "pos": "16º",
+        "pos": "15º",
         "jogo": "Star Fox (1993)"
       },
       {
-        "pos": "17º",
+        "pos": "16º",
         "jogo": "Hades"
       },
       {
-        "pos": "18º",
+        "pos": "17º",
         "jogo": "Rhythm Heaven Groove"
       },
       {
-        "pos": "19º",
+        "pos": "18º",
         "jogo": "Uncharted: The Lost Legacy"
       },
       {
-        "pos": "20º",
+        "pos": "19º",
         "jogo": "Resident Evil 0 (Origins Collection)"
       },
       {
-        "pos": "21º",
+        "pos": "20º",
         "jogo": "Alan Wake"
       },
       {
-        "pos": "22º",
+        "pos": "21º",
         "jogo": "Alan Wake's American Nightmare"
       },
       {
-        "pos": "23º",
+        "pos": "22º",
         "jogo": "The Exit 8 Game"
       },
       {
-        "pos": "24º",
+        "pos": "23º",
         "jogo": "TMNT: The Cowabunga Collection"
       }
     ],
@@ -8615,5 +8611,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-23T17:04:01.678Z"
+  "last_updated": "2026-12-23T17:04:09.549Z"
 }
