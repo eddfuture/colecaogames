@@ -7901,35 +7901,35 @@
       },
       {
         "pos": "17º",
-        "jogo": "Rhythm Heaven Groove"
+        "jogo": "Animal Crossing: New Horizons (Switch 2 Version)"
       },
       {
         "pos": "18º",
-        "jogo": "Uncharted: The Lost Legacy"
+        "jogo": "Rhythm Heaven Groove"
       },
       {
         "pos": "19º",
-        "jogo": "Resident Evil 0 (Origins Collection)"
+        "jogo": "Uncharted: The Lost Legacy"
       },
       {
         "pos": "20º",
-        "jogo": "Alan Wake"
+        "jogo": "Resident Evil 0 (Origins Collection)"
       },
       {
         "pos": "21º",
-        "jogo": "Alan Wake's American Nightmare"
+        "jogo": "Alan Wake"
       },
       {
         "pos": "22º",
-        "jogo": "The Exit 8 Game"
+        "jogo": "Alan Wake's American Nightmare"
       },
       {
         "pos": "23º",
-        "jogo": "TMNT: The Cowabunga Collection"
+        "jogo": "The Exit 8 Game"
       },
       {
         "pos": "24º",
-        "jogo": "Animal Crossing: New Horizons (Switch 2 Version)"
+        "jogo": "TMNT: The Cowabunga Collection"
       }
     ],
     "2027": [],
@@ -8615,5 +8615,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-23T17:04:12.396Z"
+  "last_updated": "2026-12-23T17:04:16.667Z"
 }
