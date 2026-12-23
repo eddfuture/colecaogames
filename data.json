@@ -7905,35 +7905,35 @@
       },
       {
         "pos": "18º",
-        "jogo": "Rhythm Heaven Groove"
+        "jogo": "Fire Emblem: Fortunes Weave"
       },
       {
         "pos": "19º",
-        "jogo": "Uncharted: The Lost Legacy"
+        "jogo": "Rhythm Heaven Groove"
       },
       {
         "pos": "20º",
-        "jogo": "Resident Evil 0 (Origins Collection)"
+        "jogo": "Uncharted: The Lost Legacy"
       },
       {
         "pos": "21º",
-        "jogo": "Alan Wake"
+        "jogo": "Resident Evil 0 (Origins Collection)"
       },
       {
         "pos": "22º",
-        "jogo": "Alan Wake's American Nightmare"
+        "jogo": "Alan Wake"
       },
       {
         "pos": "23º",
-        "jogo": "The Exit 8 Game"
+        "jogo": "Alan Wake's American Nightmare"
       },
       {
         "pos": "24º",
-        "jogo": "TMNT: The Cowabunga Collection"
+        "jogo": "The Exit 8 Game"
       },
       {
         "pos": "25º",
-        "jogo": "Fire Emblem: Fortunes Weave"
+        "jogo": "TMNT: The Cowabunga Collection"
       }
     ],
     "2027": [],
@@ -8619,5 +8619,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-23T17:04:29.298Z"
+  "last_updated": "2026-12-23T17:04:32.257Z"
 }
