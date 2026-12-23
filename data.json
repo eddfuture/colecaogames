@@ -8535,6 +8535,10 @@
       {
         "pos": "5º",
         "jogo": "Rhythm Heaven Groove"
+      },
+      {
+        "pos": "6º",
+        "jogo": "Fire Emblem: Fortunes Weave"
       }
     ],
     "2027": [],
@@ -8611,5 +8615,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-23T17:02:48.870Z"
+  "last_updated": "2026-12-23T17:03:38.775Z"
 }
