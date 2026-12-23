@@ -7926,6 +7926,10 @@
       {
         "pos": "23º",
         "jogo": "TMNT: The Cowabunga Collection"
+      },
+      {
+        "pos": "24º",
+        "jogo": "Animal Crossing: New Horizons (Switch 2 Version)"
       }
     ],
     "2027": [],
@@ -8611,5 +8615,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-23T17:04:09.549Z"
+  "last_updated": "2026-12-23T17:04:12.396Z"
 }
