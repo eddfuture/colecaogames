@@ -8530,15 +8530,15 @@
       },
       {
         "pos": "4º",
-        "jogo": "Star Fox (2026)"
+        "jogo": "Fire Emblem: Fortunes Weave"
       },
       {
         "pos": "5º",
-        "jogo": "Rhythm Heaven Groove"
+        "jogo": "Star Fox (2026)"
       },
       {
         "pos": "6º",
-        "jogo": "Fire Emblem: Fortunes Weave"
+        "jogo": "Rhythm Heaven Groove"
       }
     ],
     "2027": [],
@@ -8615,5 +8615,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-23T17:03:38.775Z"
+  "last_updated": "2026-12-23T17:03:42.718Z"
 }
