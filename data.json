@@ -7012,16 +7012,17 @@
       "plataforma": "Nintendo DS",
       "lancamento": 2006,
       "genero": "RPG",
-      "subgenero": null,
+      "subgenero": "TBS (Turn-Based)",
       "tempo": null,
       "status": "3 - Concluído",
       "quando": null,
       "nota": "5 - Perfeito",
       "midia": "Física",
       "categoria": null,
-      "favorito": false,
+      "favorito": true,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1798473216843,
@@ -8729,5 +8730,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:55:00.623Z"
+  "last_updated": "2026-12-28T15:55:03.408Z"
 }
