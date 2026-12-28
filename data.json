@@ -6959,7 +6959,7 @@
       "plataforma": "Nintendo Wii",
       "lancamento": 2007,
       "genero": "Puzzle",
-      "subgenero": null,
+      "subgenero": "Point and Click",
       "tempo": null,
       "status": "3 - Concluído",
       "quando": null,
@@ -6968,7 +6968,8 @@
       "categoria": null,
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1798472652910,
@@ -7424,7 +7425,8 @@
     "1797946506698": "https://store-images.s-microsoft.com/image/apps.939.13528912654162373.752dd58c-93b6-40eb-ba0f-2d5ce3229dff.c6499c2f-2c1f-4613-9031-089cbe7d35d9",
     "1797947998573": "https://store-images.s-microsoft.com/image/apps.59711.13561496157760288.f7bf4326-45d3-4a39-8977-2f5f5ce39a58.1565d463-b13f-4078-8fc4-9c0688d2fb21",
     "1798472619130": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWxYm6vsf4iLPz8mFj7rK8GtVbq7OyhTICfA0By5iNCOk-1XUGH0joATz8&s=10",
-    "1798472652910": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvxGAmI2GoevJUUCQjBgtk6YRGsvdKBuLUuoBkKx5WzUG9UutneDVzTJU&s=10"
+    "1798472652910": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvxGAmI2GoevJUUCQjBgtk6YRGsvdKBuLUuoBkKx5WzUG9UutneDVzTJU&s=10",
+    "1798472640014": "https://m.media-amazon.com/images/M/MV5BODY0NzlkMTItZGQyNy00ODg2LWFmYjctZjI4Zjg2ZGM0ZTE5XkEyXkFqcGc@._V1_.jpg"
   },
   "rankings_jogados": {
     "2020": [
@@ -8656,5 +8658,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:46:00.929Z"
+  "last_updated": "2026-12-28T15:47:31.858Z"
 }
