@@ -6988,6 +6988,23 @@
       "trilha": true,
       "revisitar": false,
       "replay": false
+    },
+    {
+      "id": 1798473156205,
+      "nome": "Pokémon: Soul Silver",
+      "plataforma": "Nintendo DS",
+      "lancamento": 2009,
+      "genero": "RPG",
+      "subgenero": null,
+      "tempo": null,
+      "status": "3 - Concluído",
+      "quando": null,
+      "nota": "4 - Ótimo",
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8658,5 +8675,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:50:17.996Z"
+  "last_updated": "2026-12-28T15:52:38.549Z"
 }
