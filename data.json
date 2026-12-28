@@ -7039,6 +7039,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1798473227583,
+      "nome": "Castlevania: Dawn of Sorrow",
+      "plataforma": "Nintendo DS",
+      "lancamento": 2005,
+      "genero": "Metroidvania",
+      "subgenero": null,
+      "tempo": null,
+      "status": "3 - Concluído",
+      "quando": null,
+      "nota": "5 - Perfeito",
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8709,5 +8726,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:53:38.999Z"
+  "last_updated": "2026-12-28T15:53:49.587Z"
 }
