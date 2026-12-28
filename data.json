@@ -6940,17 +6940,18 @@
       "nome": "Wii Fit Plus",
       "plataforma": "Nintendo Wii",
       "lancamento": 2009,
-      "genero": "Party Game",
-      "subgenero": null,
+      "genero": "Esporte",
+      "subgenero": "Minigames",
       "tempo": null,
-      "status": "6 - Sem Interesse",
+      "status": "3 - Concluído",
       "quando": null,
       "nota": "2 - Fraco",
       "midia": "Física",
       "categoria": null,
       "favorito": false,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1798472640014,
@@ -8653,5 +8654,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:45:13.238Z"
+  "last_updated": "2026-12-28T15:45:15.980Z"
 }
