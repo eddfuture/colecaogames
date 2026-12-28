@@ -7031,16 +7031,17 @@
       "plataforma": "Nintendo DS",
       "lancamento": 2007,
       "genero": "Aventura",
-      "subgenero": null,
+      "subgenero": "Plataforma",
       "tempo": null,
       "status": "3 - Concluído",
       "quando": null,
       "nota": "5 - Perfeito",
       "midia": "Física",
       "categoria": null,
-      "favorito": false,
+      "favorito": true,
       "trilha": false,
-      "revisitar": false
+      "revisitar": false,
+      "replay": false
     },
     {
       "id": 1798473227583,
@@ -8733,5 +8734,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:55:47.515Z"
+  "last_updated": "2026-12-28T15:55:49.911Z"
 }
