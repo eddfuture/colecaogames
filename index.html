@@ -1500,6 +1500,7 @@ const INITIAL_DATA = {"games": [{"id": 1, "nome": "Animal Crossing: New Horizons
 // ========== STATE ==========
 let games = [];
 let currentGameId = null;
+const EXTRA_PLATFORMS = ['Nintendo DS'];
 let rankingJogadosYear = String(new Date().getFullYear());
 let rankingLancadosYear = String(new Date().getFullYear());
 let rankingsJogados = null;
@@ -1531,7 +1532,7 @@ const PLATFORM_ICONS = {
   'Nintendo Switch': '🕹️', 'Nintendo Switch 2': '🕹️', 'Nintendo Wii': '🕹️',
   'XBOX 360': '🟢', 'Steam': '🖥️', 'PSN': '🎮',
   'Nintendo 64 [Emu]': '🕹️', 'GBA [Emu]': '📱', 'SNES [Emu]': '🕹️',
-  'GameCube [Emu]': '🕹️', 'Game Boy [Emu]': '📱',
+  'GameCube [Emu]': '🕹️', 'Game Boy [Emu]': '📱', 'Nintendo DS': '📱',
 };
 
 // ========== GITHUB SYNC ==========
@@ -1904,7 +1905,7 @@ let activeStatusFilters = new Set();
 
 function buildFilters() {
   const generos = [...new Set(games.map(g => g.genero).filter(Boolean))].sort();
-  const plataformas = [...new Set(games.map(g => g.plataforma).filter(Boolean))].sort();
+  const plataformas = [...new Set([...games.map(g => g.plataforma), ...EXTRA_PLATFORMS].filter(Boolean))].sort();
   const midias = [...new Set(games.map(g => g.midia).filter(Boolean))].sort();
 
   const anos = [...new Set(games.map(g => g.quando).filter(Boolean))]
@@ -2513,7 +2514,7 @@ function _openModal(id) {
   document.getElementById('edit-tempo').value = g.tempo || '';
 
   // Populate datalists with existing values
-  const plataformas = [...new Set(games.map(g => g.plataforma).filter(Boolean))].sort();
+  const plataformas = [...new Set([...games.map(g => g.plataforma), ...EXTRA_PLATFORMS].filter(Boolean))].sort();
   const generos = [...new Set(games.map(g => g.genero).filter(Boolean))].sort();
   const subgeneros = [...new Set(games.map(g => g.subgenero).filter(Boolean))].sort();
   document.getElementById('list-plataformas').innerHTML = plataformas.map(p => `<option value="${p}">`).join('');
@@ -2714,14 +2715,14 @@ function buildRankings() {
   if (!rankingsLancados) rankingsLancados = JSON.parse(JSON.stringify(INITIAL_DATA.ranking_lancados));
 
   const currentYear = new Date().getFullYear();
-  const yearsJogados = Object.keys(rankingsJogados).filter(y => !isNaN(parseInt(y)) && parseInt(y) >= 2020 && parseInt(y) <= currentYear);
+  const yearsJogados = ['2020','2021','2022','2023','2024','2025','2026','2027'];
   const tabsJogados = document.getElementById('tabs-jogados');
   tabsJogados.innerHTML = yearsJogados.map(y =>
     `<span class="year-tab ${y === rankingJogadosYear ? 'active' : ''}" onclick="setRankingYear('jogados','${y}')">${y}</span>`
   ).join('');
   renderRankingTable('table-jogados', getRankingList('jogados', rankingJogadosYear), 'jogados', rankingJogadosYear);
 
-  const yearsLancados = ['2020','2021','2022','2023','2024','2025','2026'];
+  const yearsLancados = ['2020','2021','2022','2023','2024','2025','2026','2027'];
   const tabsLancados = document.getElementById('tabs-lancados');
   tabsLancados.innerHTML = yearsLancados.map(y =>
     `<span class="year-tab ${y === rankingLancadosYear ? 'active' : ''}" onclick="setRankingYear('lancados','${y}')">${y}</span>`
@@ -3045,7 +3046,7 @@ function buildGameAwards() {
 
 // ========== ADD GAME ==========
 function buildAddForm() {
-  const plataformas = [...new Set(games.map(g => g.plataforma).filter(Boolean))].sort();
+  const plataformas = [...new Set([...games.map(g => g.plataforma), ...EXTRA_PLATFORMS].filter(Boolean))].sort();
   const generos = [...new Set(games.map(g => g.genero).filter(Boolean))].sort();
 
   const sp = document.getElementById('add-plataforma');
