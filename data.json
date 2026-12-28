@@ -7022,6 +7022,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1798473216843,
+      "nome": "The Legend of Zelda: Phantom Hourglass",
+      "plataforma": "Nintendo DS",
+      "lancamento": 2007,
+      "genero": "Aventura",
+      "subgenero": null,
+      "tempo": null,
+      "status": "3 - Concluído",
+      "quando": null,
+      "nota": "5 - Perfeito",
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8692,5 +8709,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:52:51.877Z"
+  "last_updated": "2026-12-28T15:53:38.999Z"
 }
