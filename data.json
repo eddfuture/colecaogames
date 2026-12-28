@@ -6976,7 +6976,7 @@
       "plataforma": "Nintendo Wii",
       "lancamento": 2006,
       "genero": "Esporte",
-      "subgenero": null,
+      "subgenero": "Minigames",
       "tempo": null,
       "status": "3 - Concluído",
       "quando": null,
@@ -6984,8 +6984,9 @@
       "midia": "Física",
       "categoria": null,
       "favorito": false,
-      "trilha": false,
-      "revisitar": false
+      "trilha": true,
+      "revisitar": false,
+      "replay": false
     }
   ],
   "covers": {
@@ -8654,5 +8655,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:45:15.980Z"
+  "last_updated": "2026-12-28T15:45:57.861Z"
 }
