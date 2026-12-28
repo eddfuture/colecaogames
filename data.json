@@ -6951,6 +6951,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1798472640014,
+      "nome": "Zack & Wiki: Quest for Barbaro's Treasure",
+      "plataforma": "Nintendo Wii",
+      "lancamento": 2007,
+      "genero": "Puzzle",
+      "subgenero": null,
+      "tempo": null,
+      "status": "3 - Concluído",
+      "quando": null,
+      "nota": "4 - Ótimo",
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8618,5 +8635,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:43:41.566Z"
+  "last_updated": "2026-12-28T15:44:03.003Z"
 }
