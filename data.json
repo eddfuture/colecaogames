@@ -7005,6 +7005,23 @@
       "favorito": false,
       "trilha": false,
       "revisitar": false
+    },
+    {
+      "id": 1798473169116,
+      "nome": "Pokémon: Diamond",
+      "plataforma": "Nintendo DS",
+      "lancamento": 2006,
+      "genero": "RPG",
+      "subgenero": null,
+      "tempo": null,
+      "status": "3 - Concluído",
+      "quando": null,
+      "nota": "5 - Perfeito",
+      "midia": "Física",
+      "categoria": null,
+      "favorito": false,
+      "trilha": false,
+      "revisitar": false
     }
   ],
   "covers": {
@@ -8675,5 +8692,5 @@
     }
   },
   "migr_cat_2027": true,
-  "last_updated": "2026-12-28T15:52:38.549Z"
+  "last_updated": "2026-12-28T15:52:51.877Z"
 }
